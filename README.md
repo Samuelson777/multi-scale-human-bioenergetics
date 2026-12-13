@@ -105,4 +105,4 @@ By pairing a rigorous systems-level synthesis with an open-access interactive ex
 
 * **Manuscript, Synthesized Data & Figures:** Licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-* **Interactive Web Application (`index.html`):** Licensed under the [MIT License](https://opensource.org/licenses/MIT).
+* **Interactive Web Application (`index.html`):** Licensed under the [MIT License](https://github.com/Samuelson777/multi-scale-human-bioenergetics/blob/main/LICENSE).
